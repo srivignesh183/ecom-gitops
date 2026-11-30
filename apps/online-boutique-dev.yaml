@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/YOUR_USERNAME/ecom-gitops.git
+    repoURL: https://github.com/srivignesh183/ecom-gitops.git
     targetRevision: main
     path: services/online-boutique/overlays/dev
   destination:
