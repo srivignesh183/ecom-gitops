@@ -31,8 +31,8 @@ patches:
             containers:
               - name: server
                 resources:
-                  requests: {cpu: 100m, memory: 64Mi}
-                  limits: {cpu: 300m, memory: 128Mi}
+                  requests: {cpu: 100m, memory: 128Mi}
+                  limits: {cpu: 300m, memory: 256Mi}
   - target: {kind: Deployment, name: checkoutservice}
     patch: |-
       apiVersion: apps/v1
