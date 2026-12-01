@@ -3,6 +3,7 @@ kind: Kustomization
 namespace: dev
 resources:
   - ../../base
+  - hpa.yaml
 patches:
   - target: {kind: Deployment, name: frontend}
     patch: |-
@@ -11,7 +12,6 @@ patches:
       metadata:
         name: frontend
       spec:
-        replicas: 3
         template:
           spec:
             containers:
