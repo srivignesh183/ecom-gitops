@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://prometheus-community.github.io/helm-charts
     chart: kube-prometheus-stack
-    targetRevision: PASTE_VERSION_HERE
+    targetRevision: X.Y.Z
     helm:
       releaseName: monitoring
       valuesObject:
